@@ -1,0 +1,7 @@
+public
+.git
+.github
+.direnv
+.envrc
+result
+*.md

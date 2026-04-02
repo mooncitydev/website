@@ -14,9 +14,9 @@ include_path = true
 include_content = true
 index_format = "elasticlunr_json"
 
-[markdown]
-highlight_code = true
-highlight_theme = "ayu-light"
+[markdown.highlighting]
+enabled = true
+theme = "one-light"
 
 [extra]
 toc = true
