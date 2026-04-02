@@ -1,4 +1,10 @@
-# apollo
+# nxm.rs website
+
+Source for [nxm.rs](https://nxm.rs): marketing and docs for Nexum, built with [Zola](https://getzola.org) and a customized [Apollo](https://github.com/not-matthias/apollo) theme. See [CLAUDE.md](./CLAUDE.md) for how to build and edit the site.
+
+---
+
+## apollo (theme)
 
 Modern and minimalistic blog theme powered by [Zola](https://getzola.org). See a live preview [here](https://not-matthias.github.io/apollo).
 

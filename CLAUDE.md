@@ -85,7 +85,7 @@ All content files use TOML front matter (+++). Common fields:
 - MathJax rendering for mathematical expressions
 - Mermaid diagram support via shortcode
 - Custom note shortcode for toggleable notes
-- Syntax highlighting with Ayu Light theme
+- Syntax highlighting with the `one-light` theme (see `[markdown.highlighting]` in `config.toml`)
 - Table of contents (TOC) generation
 - RSS/Atom feeds
 - Git-based edit links (configured to point to GitHub)
